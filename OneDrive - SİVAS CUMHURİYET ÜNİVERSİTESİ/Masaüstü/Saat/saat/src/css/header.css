@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+body{
+
+  background-color: black;
+  background-image: url("src/images/bg1.jpg"); 
+  background-size: cover;       
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
+  background-position: center;  
+
+}
+.sepet{
+  position: absolute;
+  right: 40px;
+  color: white;
+  top: 40px;
+}
+.profil{
+  position: absolute;
+  right: 80px;
+  color: white;
+  top: 40px;
+}
+.cont{
+  position: absolute;
+  right: 120px;
+  color: white;
+  top: 40px;
+}
+
+@media (max-width: 600px) {
+  body{
+  background-color: black;
+  background-image: url("src/images/bg1.jpg");  
+  background-size: cover;       
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
+  background-position: center;
+  
+
+  }
+  .sepet{
+    right: 10px;
+    top: 10px;
+    color: white;
+    
+  }
+  .profil{
+  position: absolute;
+  right: 10px;
+  color: white;
+  top: 40px;
+}
+.cont{
+  position: absolute;
+  right: 10px;
+  color: white;
+  top: 70px;
+}
+}
+
+.header{
+    position: fixed;
+    width: 100%;
+    background-color: black;
+    overflow: hidden;
+    height: 100px;
+    top: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Orbitron', sans-serif;
+     
+}
+
+.titles {
+  display: flex;
+  gap: 15px; 
+  align-items: center;
+}
+
+.titles h1 {
+  font-size: 12px;
+  color: white;
+  margin: 0;
+  
+}
+
+ @media (max-width: 600px) {
+  .header{
+    border-radius:10px;
+  }
+    .titles {
+      display: flex;
+      gap: 5px;
+      align-items: center;
+      background-color: #333;
+      padding: 10px;
+      margin-left: 20px;
+      margin-top: 0px;
+    }
+
+    .titles h1 {
+      font-size: 10px;
+      color: white;
+      margin: 0;
+      white-space: nowrap;
+    }
+    .logo{
+ padding: 5px;
+  display: inline-block;
+  margin-left: 0px;
+  width: 50px;
+  
+  position: fixed;
+  top: 0px;
+  left: 10px;
+  
+  
+  overflow: visible !important; 
+  height: auto; 
+  z-index: 1000; 
+    }
+  }
+
+  .logo{
+ padding: 5px;
+  display: inline-block;
+  margin-left: 10px;
+  width: 10cap;
+  height: auto;
+  position: fixed;
+  top: 0px;
+  left: 10px;
+  background-color: black;
+  overflow: visible !important; 
+  height: auto; 
+  z-index: 1000; 
+  }
+  .logo:hover{
+    transform: scale(1.05);
+
+  }
+  .sepet:hover{
+    transform: scale(1.05);
+
+  }

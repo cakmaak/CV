@@ -1,0 +1,77 @@
+body {
+  background-color: #000;
+  overflow-x: hidden;
+}
+
+.fixed-header {
+  /* position: absolute; */
+  margin-top: 250px;
+  margin-left:200px;
+  height: 100px;
+  width: 100%;
+  z-index: 1000;
+  background: transparent;
+  width: 800px;
+}
+
+/* Tüm sabit elemanlar position: fixed */
+.h1 {
+  /* position: absolute; */
+  margin-top: 500px;
+  margin-left: 200px;
+  font-family: 'Playfair Display', serif;
+  font-size: 60px;
+  color: white;
+  margin: 0;
+  /* z-index: 1001; */
+  
+}
+
+.h2 {
+  /* position: absolute; */
+  margin-top: 700px;
+  margin-left: 200px;
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 300px;
+  color: white;
+  margin: 0;
+  z-index: 1001;
+  width: 500px;
+}
+
+.custom-card {
+  /* position: absolute; */
+  margin-top: -300px;
+  margin-left: 130px;
+  /* left: 1000px; */
+  width: 1000px;
+  height: 400px;
+  border-radius: 12px;
+  overflow: hidden;
+  z-index: 1001;
+  margin-bottom: 400px;
+  
+}
+
+/* .custom-card:hover {
+  transform: scale(1.05);
+} */
+
+.custom-card .card-img-top {
+  margin-left: 600px;
+  /* margin-top:0px; */
+  height: 350px;
+  width: 300px;
+  object-fit: cover;
+  border-bottom: 1px solid #444;
+  border-radius: 20px;
+}
+
+.card-title {
+  font-family: 'Dancing Script', cursive;
+  color: white;
+  margin-left: 600px;
+  margin-top: 10px;
+}
+
